@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcin Złotkowski — Dziennikarz tvn24.pl</title>
+  <meta name="description" content="Marcin Złotkowski — dziennikarz polityczny tvn24.pl i komentator TVN24. Artykuły, analizy, Newsletter polityczny oraz występy w programie W kuluarach." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="profile-header">
+      <div class="profile-top">
+        <div class="avatar-wrap">
+          <img
+            id="author-photo"
+            src="assets/marcin-zlotkowski.png"
+            alt="Marcin Złotkowski"
+            width="92"
+            height="92"
+          />
+        </div>
+        <div>
+          <h1 class="author-name">Marcin Złotkowski</h1>
+          <p class="author-role">Dziennikarz tvn24.pl</p>
+        </div>
+      </div>
+
+      <p class="author-bio">
+        W TVN od początku 2018 roku. Najpierw jako researcher w
+        <a href="https://tvn24.pl/plus/programy/fakty" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-fakty">„Faktach”</a>,
+        później redaktor w tvn24.pl. Studiował dziennikarstwo, stosunki międzynarodowe i politologię. Zajmuje się przede wszystkim polską polityką, o której nie tylko pisze w tvn24.pl, ale też opowiada na antenie TVN24, między innymi w
+        <a href="https://tvn24.pl/plus/programy/w-kuluarach" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-kuluary">programie „W kuluarach”</a>.
+      </p>
+
+      <p class="author-bio">
+        W swojej pracy łączy śledzenie bieżących wydarzeń z zaglądaniem do politycznych archiwów. Autor licznych tekstów wyjaśniających meandry polskiej sceny partyjnej, autorskich analiz oraz
+        <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-newsletter">Newslettera politycznego</a>
+        dostępnego w ramach subskrypcji TVN24+. Dziennikarski <em>homo politicus</em>.
+      </p>
+
+      <nav class="quick-nav" aria-label="Skróty">
+        <a href="#artykuly" id="nav-articles">Artykuły</a>
+        <a href="#wideo" id="nav-videos">Występy w TVN24</a>
+        <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" id="nav-newsletter">Newsletter TVN24+ ↗</a>
+        <a href="#kontakt" id="nav-contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <section id="artykuly" class="section">
+      <div class="section-head">
+        <h2 class="section-label">Artykuły</h2>
+        <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" class="muted-link" id="all-articles-tvn24">
+          Profil autora w tvn24.pl ↗
+        </a>
+      </div>
+      <div id="articles-list"></div>
+      <div class="toggle-wrap">
+        <button type="button" id="toggle-articles-btn" class="btn-subtle"></button>
+      </div>
+    </section>
+
+    <section id="wideo" class="section">
+      <div class="section-head">
+        <h2 class="section-label">Na antenie TVN24 · Wideo</h2>
+      </div>
+      <div id="videos-list" class="video-list"></div>
+    </section>
+
+    <footer id="kontakt" class="site-footer">
+      <div>
+        <strong style="color:var(--ink);font-weight:500">Kontakt:</strong>
+        <a href="mailto:marcin.zlotkowski@wbd.com" class="underline-link" id="contact-mailto">marcin.zlotkowski@wbd.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://x.com/mjzlotkovsky" target="_blank" rel="noopener noreferrer" id="footer-x">X (Twitter) ↗</a>
+        <a href="https://www.instagram.com/mjzlotkovsky/" target="_blank" rel="noopener noreferrer" id="footer-instagram">Instagram ↗</a>
+        <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" id="footer-author-url">tvn24.pl ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
