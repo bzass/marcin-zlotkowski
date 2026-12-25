@@ -3,85 +3,299 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Marcin Złotkowski — Dziennikarz tvn24.pl</title>
-  <meta name="description" content="Marcin Złotkowski — dziennikarz polityczny tvn24.pl i komentator TVN24. Artykuły, analizy, Newsletter polityczny oraz występy w programie W kuluarach." />
+  <title>Marcin Złotkowski — Dziennikarz polityczny TVN24</title>
+  <meta name="description" content="Oficjalna wizytówka dziennikarska Marcina Złotkowskiego — analizy polskiej polityki w tvn24.pl, występy na antenie TVN24 (W kuluarach, Tak jest) oraz Newsletter polityczny TVN24+." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="page">
-    <header class="profile-header">
-      <div class="profile-top">
-        <div class="avatar-wrap">
-          <img
-            id="author-photo"
-            src="assets/marcin-zlotkowski.png"
-            alt="Marcin Złotkowski"
-            width="92"
-            height="92"
-          />
-        </div>
-        <div>
-          <h1 class="author-name">Marcin Złotkowski</h1>
-          <p class="author-role">Dziennikarz tvn24.pl</p>
-        </div>
-      </div>
 
-      <p class="author-bio">
-        W TVN od początku 2018 roku. Najpierw jako researcher w
-        <a href="https://tvn24.pl/plus/programy/fakty" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-fakty">„Faktach”</a>,
-        później redaktor w tvn24.pl. Studiował dziennikarstwo, stosunki międzynarodowe i politologię. Zajmuje się przede wszystkim polską polityką, o której nie tylko pisze w tvn24.pl, ale też opowiada na antenie TVN24, między innymi w
-        <a href="https://tvn24.pl/plus/programy/w-kuluarach" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-kuluary">programie „W kuluarach”</a>.
-      </p>
+  <!-- STICKY MASTHEAD -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#profil" class="brand" id="nav-brand">
+        <span class="brand-name">Marcin Złotkowski</span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-tag">TVN24</span>
+      </a>
 
-      <p class="author-bio">
-        W swojej pracy łączy śledzenie bieżących wydarzeń z zaglądaniem do politycznych archiwów. Autor licznych tekstów wyjaśniających meandry polskiej sceny partyjnej, autorskich analiz oraz
-        <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" class="bio-link" id="bio-newsletter">Newslettera politycznego</a>
-        dostępnego w ramach subskrypcji TVN24+. Dziennikarski <em>homo politicus</em>.
-      </p>
-
-      <nav class="quick-nav" aria-label="Skróty">
-        <a href="#artykuly" id="nav-articles">Artykuły</a>
-        <a href="#wideo" id="nav-videos">Występy w TVN24</a>
-        <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" id="nav-newsletter">Newsletter TVN24+ ↗</a>
-        <a href="#kontakt" id="nav-contact">Kontakt</a>
+      <nav class="nav-links" aria-label="Główna nawigacja">
+        <a href="#profil" id="nav-profil" class="is-active">Profil</a>
+        <a href="#wybrane" id="nav-wybrane">Wybrane</a>
+        <a href="#wideo" id="nav-wideo">Na antenie</a>
+        <a href="#archiwum" id="nav-archiwum">Archiwum</a>
+        <a href="#kontakt" id="nav-kontakt">Kontakt</a>
       </nav>
-    </header>
 
-    <section id="artykuly" class="section">
-      <div class="section-head">
-        <h2 class="section-label">Artykuły</h2>
-        <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" class="muted-link" id="all-articles-tvn24">
-          Profil autora w tvn24.pl ↗
-        </a>
-      </div>
-      <div id="articles-list"></div>
-      <div class="toggle-wrap">
-        <button type="button" id="toggle-articles-btn" class="btn-subtle"></button>
+      <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" class="nav-cta" id="nav-newsletter-cta">
+        Newsletter TVN24+ ↗
+      </a>
+    </div>
+
+    <nav class="mobile-strip" aria-label="Nawigacja mobilna">
+      <a href="#profil">Profil</a>
+      <a href="#wybrane">Wybrane teksty</a>
+      <a href="#wideo">Na antenie TVN24</a>
+      <a href="#archiwum">Archiwum (30)</a>
+      <a href="#newsletter">Newsletter</a>
+      <a href="#kontakt">Kontakt &amp; Media</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. EDITORIAL SPLIT HERO -->
+    <section id="profil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-dateline">Warszawa · Polityka krajowa · TVN24</p>
+          <h1 class="hero-title">Marcin Złotkowski</h1>
+          <p class="hero-standfirst">
+            Dziennikarz polityczny <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" class="inline-link" id="hero-tvn24-inline">tvn24.pl</a> i komentator na antenie TVN24.
+          </p>
+          <p class="hero-bio">
+            W TVN od początku 2018 roku — najpierw jako researcher w
+            <a href="https://tvn24.pl/plus/programy/fakty" target="_blank" rel="noopener noreferrer" class="inline-link" id="bio-fakty">„Faktach”</a>,
+            później redaktor i autor analiz w tvn24.pl. Studiował dziennikarstwo, stosunki międzynarodowe i politologię. Na antenie TVN24 komentuje polską politykę m.in. w programie
+            <a href="https://tvn24.pl/plus/programy/w-kuluarach" target="_blank" rel="noopener noreferrer" class="inline-link" id="bio-kuluary">„W kuluarach”</a>.
+            W swojej pracy łączy śledzenie bieżących rozgrywek sejmowych z zaglądaniem do politycznych archiwów. Autor
+            <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" class="inline-link" id="bio-newsletter">Newslettera politycznego</a>
+            w TVN24+.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#wybrane" class="btn btn-dark" id="hero-btn-articles">Wybrane publikacje ↓</a>
+            <a href="#wideo" class="btn btn-outline" id="hero-btn-video">Występy TVN24</a>
+
+            <div class="hero-socials" aria-label="Media społecznościowe i e-mail">
+              <a href="mailto:marcin.zlotkowski@wbd.com" class="icon-btn" id="hero-social-mail" title="Napisz e-mail: marcin.zlotkowski@wbd.com" aria-label="E-mail">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <a href="https://x.com/mjzlotkovsky" target="_blank" rel="noopener noreferrer" class="icon-btn" id="hero-social-x" title="Profil na X (@mjzlotkovsky)" aria-label="X (Twitter)">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/mjzlotkovsky/" target="_blank" rel="noopener noreferrer" class="icon-btn" id="hero-social-ig" title="Instagram (@mjzlotkovsky)" aria-label="Instagram">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="portrait-stage" aria-label="Wizytówka autora">
+          <div class="portrait-backdrop">
+            <div class="portrait-ring">
+              <img src="assets/marcin-zlotkowski.png" alt="Marcin Złotkowski — dziennikarz TVN24" width="176" height="176" />
+            </div>
+            <p class="portrait-quote">„Dziennikarski homo politicus.”</p>
+            <p class="portrait-caption">Redaktor tvn24.pl · Komentator TVN24</p>
+          </div>
+          <div class="portrait-facts">
+            <div class="fact-cell">
+              <div class="fact-value">od 2018</div>
+              <div class="fact-label">w grupie TVN</div>
+            </div>
+            <div class="fact-cell">
+              <div class="fact-value">W kuluarach</div>
+              <div class="fact-label">komentator TVN24</div>
+            </div>
+            <div class="fact-cell">
+              <div class="fact-value">TVN24+</div>
+              <div class="fact-label">Newsletter polityczny</div>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section id="wideo" class="section">
-      <div class="section-head">
-        <h2 class="section-label">Na antenie TVN24 · Wideo</h2>
+    <!-- 2. MAGAZINE FEATURED STORIES -->
+    <section id="wybrane" class="section-light reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Wybrane publikacje</p>
+            <h2 class="section-heading">Najgłośniejsze teksty i analizy</h2>
+          </div>
+          <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" class="section-link" id="featured-all-link">
+            Wszystkie teksty na tvn24.pl <span>↗</span>
+          </a>
+        </div>
+
+        <div id="featured-layout" class="featured-layout"></div>
       </div>
-      <div id="videos-list" class="video-list"></div>
     </section>
 
-    <footer id="kontakt" class="site-footer">
-      <div>
-        <strong style="color:var(--ink);font-weight:500">Kontakt:</strong>
-        <a href="mailto:marcin.zlotkowski@wbd.com" class="underline-link" id="contact-mailto">marcin.zlotkowski@wbd.com</a>
+    <!-- 3. BROADCAST TVN24 STUDIO BAND (DARK CONTRAST) -->
+    <section id="wideo" class="broadcast-band reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Antena TVN24 &amp; TVN24+</p>
+            <h2 class="section-heading">Występy telewizyjne i komentarze</h2>
+            <p class="section-sub">
+              Wybrane wydania programów publicystycznych, w których Marcin Złotkowski analizuje kulisy polskiej sceny politycznej.
+            </p>
+          </div>
+
+          <div class="broadcast-filters" id="video-filters" role="tablist" aria-label="Filtruj odcinki po programie">
+            <button type="button" class="studio-tab is-active" data-program="Wszystkie" id="vf-all">Wszystkie</button>
+            <button type="button" class="studio-tab" data-program="W kuluarach" id="vf-kuluary">W kuluarach</button>
+            <button type="button" class="studio-tab" data-program="Tak jest" id="vf-takjest">Tak jest</button>
+          </div>
+        </div>
+
+        <div id="video-showcase" class="video-showcase"></div>
       </div>
-      <div class="footer-links">
-        <a href="https://x.com/mjzlotkovsky" target="_blank" rel="noopener noreferrer" id="footer-x">X (Twitter) ↗</a>
-        <a href="https://www.instagram.com/mjzlotkovsky/" target="_blank" rel="noopener noreferrer" id="footer-instagram">Instagram ↗</a>
-        <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" id="footer-author-url">tvn24.pl ↗</a>
+    </section>
+
+    <!-- 4. INTERACTIVE ARCHIVE INDEX -->
+    <section id="archiwum" class="section-light reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Indeks publikacji</p>
+            <h2 class="section-heading">Archiwum artykułów</h2>
+            <p class="section-sub">
+              Ostatnie 30 tekstów z profilu autorskiego na tvn24.pl — z szybkim filtrowaniem tematycznym i wyszukiwarką.
+            </p>
+          </div>
+        </div>
+
+        <div class="archive-controls">
+          <div class="topic-tabs" id="topic-tabs">
+            <button type="button" class="topic-btn is-active" data-topic="Wszystkie" id="tf-all">Wszystkie</button>
+            <button type="button" class="topic-btn" data-topic="Koalicja i rząd" id="tf-koalicja">Koalicja i rząd</button>
+            <button type="button" class="topic-btn" data-topic="Prawica i PiS" id="tf-prawica">Prawica i PiS</button>
+            <button type="button" class="topic-btn" data-topic="Trybunał i państwo" id="tf-trybunal">Trybunał i państwo</button>
+            <button type="button" class="topic-btn" data-topic="Media i narracje" id="tf-media">Media i narracje</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="search" id="archive-search" placeholder="Szukaj po nazwisku lub temacie..." aria-label="Szukaj artykułu" />
+          </div>
+        </div>
+
+        <div id="archive-list" class="archive-list"></div>
+
+        <div class="archive-more-wrap">
+          <span id="archive-count" style="font-family:var(--font-mono);font-size:0.76rem;color:var(--ink-muted)"></span>
+          <button type="button" id="toggle-archive-btn" class="btn btn-outline"></button>
+        </div>
       </div>
-    </footer>
+    </section>
+
+    <!-- 5. NEWSLETTER FEATURE -->
+    <section id="newsletter" class="newsletter-section reveal">
+      <div class="container">
+        <div class="newsletter-card">
+          <div>
+            <p class="section-kicker">Autorski cykl w TVN24+</p>
+            <h2 class="section-heading">Newsletter polityczny</h2>
+            <p class="section-sub" style="margin-top:0.65rem">
+              Cotygodniowa synteza najważniejszych wydarzeń w Sejmie i rządzie — pisana spokojnie, z kontekstem historycznym i wiedzą z politycznych kuluarów.
+            </p>
+            <ul class="newsletter-points">
+              <li>Zakulisowe rozmowy partyjne</li>
+              <li>Kontekst z politycznych archiwów</li>
+              <li>Dostępny w subskrypcji TVN24+</li>
+            </ul>
+          </div>
+          <div class="newsletter-cta-col">
+            <a href="https://tvn24.pl/plus/newslettery" target="_blank" rel="noopener noreferrer" class="btn btn-dark" id="newsletter-cta-btn">
+              Przejdź do Newslettera ↗
+            </a>
+            <span style="font-size:0.75rem;color:var(--ink-muted)">Publikowany regularnie w tvn24.pl/plus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KONTAKT & PRESS KIT -->
+    <section id="kontakt" class="contact-section reveal">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">Redakcja &amp; rozmówcy</p>
+          <h2 class="section-heading">Kontakt</h2>
+          <p class="section-sub">
+            Zapytania redakcyjne, zaproszenia do debat, komentarze oraz kontakt w sprawach politycznych.
+          </p>
+
+          <div class="contact-list">
+            <a href="mailto:marcin.zlotkowski@wbd.com" class="contact-card-link" id="contact-card-email">
+              <div>
+                <span class="contact-label">E-mail redakcyjny</span>
+                <span class="contact-value">marcin.zlotkowski@wbd.com</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://x.com/mjzlotkovsky" target="_blank" rel="noopener noreferrer" class="contact-card-link" id="contact-card-x">
+              <div>
+                <span class="contact-label">X (Twitter)</span>
+                <span class="contact-value">@mjzlotkovsky</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.instagram.com/mjzlotkovsky/" target="_blank" rel="noopener noreferrer" class="contact-card-link" id="contact-card-ig">
+              <div>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value">@mjzlotkovsky</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="press-card">
+          <div class="press-head">
+            <div>
+              <p class="section-kicker">Dla mediów i organizatorów</p>
+              <h3 class="section-heading" style="font-size:1.55rem">Notka biograficzna</h3>
+            </div>
+            <button type="button" class="btn btn-outline" id="copy-bio-btn" style="padding:0.5rem 1rem;font-size:0.78rem">
+              Kopiuj biogram
+            </button>
+          </div>
+
+          <blockquote id="press-bio-text" class="press-quote">
+            Marcin Złotkowski — dziennikarz polityczny portalu tvn24.pl i komentator na antenie TVN24 (m.in. w programie „W kuluarach”). W grupie TVN od początku 2018 roku, wcześniej researcher w redakcji „Faktów”. Studiował dziennikarstwo, stosunki międzynarodowe i politologię. Autor analiz polskiej sceny partyjnej oraz Newslettera politycznego w TVN24+.
+          </blockquote>
+
+          <div class="press-note">
+            <span>Gotowy opis do zapowiedzi konferencyjnych, debat i podcastów.</span>
+            <span id="copy-toast" class="copy-toast" role="status" aria-live="polite">Skopiowano do schowka ✓</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--ink);font-family:var(--font-serif);font-size:0.95rem;font-weight:500">Marcin Złotkowski</strong>
+        <span style="margin:0 0.45rem">·</span>
+        <span>Portfolio dziennikarskie</span>
+      </div>
+      <div>
+        Materiały redakcyjne publikowane w <a href="https://tvn24.pl/autorzy/marcin-zlotkowski-ap4738701" target="_blank" rel="noopener noreferrer" class="inline-link" id="footer-tvn24-link">tvn24.pl</a> (TVN S.A. / Warner Bros. Discovery).
+      </div>
+    </div>
+  </footer>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
